@@ -1,0 +1,14 @@
+D:\projects_C#\3semestr\lab3\bin\Debug\net10.0\lab3.exe
+D:\projects_C#\3semestr\lab3\bin\Debug\net10.0\lab3.deps.json
+D:\projects_C#\3semestr\lab3\bin\Debug\net10.0\lab3.runtimeconfig.json
+D:\projects_C#\3semestr\lab3\bin\Debug\net10.0\lab3.dll
+D:\projects_C#\3semestr\lab3\bin\Debug\net10.0\lab3.pdb
+D:\projects_C#\3semestr\lab3\obj\Debug\net10.0\lab3.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects_C#\3semestr\lab3\obj\Debug\net10.0\lab3.AssemblyInfoInputs.cache
+D:\projects_C#\3semestr\lab3\obj\Debug\net10.0\lab3.AssemblyInfo.cs
+D:\projects_C#\3semestr\lab3\obj\Debug\net10.0\lab3.csproj.CoreCompileInputs.cache
+D:\projects_C#\3semestr\lab3\obj\Debug\net10.0\lab3.dll
+D:\projects_C#\3semestr\lab3\obj\Debug\net10.0\refint\lab3.dll
+D:\projects_C#\3semestr\lab3\obj\Debug\net10.0\lab3.pdb
+D:\projects_C#\3semestr\lab3\obj\Debug\net10.0\lab3.genruntimeconfig.cache
+D:\projects_C#\3semestr\lab3\obj\Debug\net10.0\ref\lab3.dll
