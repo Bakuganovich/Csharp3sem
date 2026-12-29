@@ -1,0 +1,15 @@
+D:\projects_C#\3semestr\Csharp3sem\lab8\bin\Debug\net10.0\lab8.exe
+D:\projects_C#\3semestr\Csharp3sem\lab8\bin\Debug\net10.0\lab8.deps.json
+D:\projects_C#\3semestr\Csharp3sem\lab8\bin\Debug\net10.0\lab8.runtimeconfig.json
+D:\projects_C#\3semestr\Csharp3sem\lab8\bin\Debug\net10.0\lab8.dll
+D:\projects_C#\3semestr\Csharp3sem\lab8\bin\Debug\net10.0\lab8.pdb
+D:\projects_C#\3semestr\Csharp3sem\lab8\obj\Debug\net10.0\lab8.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects_C#\3semestr\Csharp3sem\lab8\obj\Debug\net10.0\lab8.AssemblyInfoInputs.cache
+D:\projects_C#\3semestr\Csharp3sem\lab8\obj\Debug\net10.0\lab8.AssemblyInfo.cs
+D:\projects_C#\3semestr\Csharp3sem\lab8\obj\Debug\net10.0\lab8.csproj.CoreCompileInputs.cache
+D:\projects_C#\3semestr\Csharp3sem\lab8\obj\Debug\net10.0\lab8.sourcelink.json
+D:\projects_C#\3semestr\Csharp3sem\lab8\obj\Debug\net10.0\lab8.dll
+D:\projects_C#\3semestr\Csharp3sem\lab8\obj\Debug\net10.0\refint\lab8.dll
+D:\projects_C#\3semestr\Csharp3sem\lab8\obj\Debug\net10.0\lab8.pdb
+D:\projects_C#\3semestr\Csharp3sem\lab8\obj\Debug\net10.0\lab8.genruntimeconfig.cache
+D:\projects_C#\3semestr\Csharp3sem\lab8\obj\Debug\net10.0\ref\lab8.dll

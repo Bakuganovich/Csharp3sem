@@ -1,0 +1,15 @@
+D:\projects_C#\3semestr\Csharp3sem\lab10\bin\Debug\net10.0\lab10.exe
+D:\projects_C#\3semestr\Csharp3sem\lab10\bin\Debug\net10.0\lab10.deps.json
+D:\projects_C#\3semestr\Csharp3sem\lab10\bin\Debug\net10.0\lab10.runtimeconfig.json
+D:\projects_C#\3semestr\Csharp3sem\lab10\bin\Debug\net10.0\lab10.dll
+D:\projects_C#\3semestr\Csharp3sem\lab10\bin\Debug\net10.0\lab10.pdb
+D:\projects_C#\3semestr\Csharp3sem\lab10\obj\Debug\net10.0\lab10.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects_C#\3semestr\Csharp3sem\lab10\obj\Debug\net10.0\lab10.AssemblyInfoInputs.cache
+D:\projects_C#\3semestr\Csharp3sem\lab10\obj\Debug\net10.0\lab10.AssemblyInfo.cs
+D:\projects_C#\3semestr\Csharp3sem\lab10\obj\Debug\net10.0\lab10.csproj.CoreCompileInputs.cache
+D:\projects_C#\3semestr\Csharp3sem\lab10\obj\Debug\net10.0\lab10.sourcelink.json
+D:\projects_C#\3semestr\Csharp3sem\lab10\obj\Debug\net10.0\lab10.dll
+D:\projects_C#\3semestr\Csharp3sem\lab10\obj\Debug\net10.0\refint\lab10.dll
+D:\projects_C#\3semestr\Csharp3sem\lab10\obj\Debug\net10.0\lab10.pdb
+D:\projects_C#\3semestr\Csharp3sem\lab10\obj\Debug\net10.0\lab10.genruntimeconfig.cache
+D:\projects_C#\3semestr\Csharp3sem\lab10\obj\Debug\net10.0\ref\lab10.dll

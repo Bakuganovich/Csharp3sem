@@ -1,0 +1,149 @@
+@page
+@model Kyrsach.Pages.IndexModel
+@{
+    ViewData["Title"] = "Мои задачи";
+}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] — TaskFlow</title>
+    <link rel="stylesheet" href="~/site.css" />
+</head>
+<body>
+    <main class="container">
+        <header class="topbar">
+            <a class="brand" href="/">TaskFlow<span>.</span></a>
+            <span class="topbar-note">Простой менеджер задач</span>
+        </header>
+
+        <section class="intro">
+            <p class="eyebrow">ВАШ ПЛАН НА ДЕНЬ</p>
+            <h1>Все задачи под контролем</h1>
+            <p class="subtitle">Добавляйте дела, задавайте сроки и отмечайте прогресс.</p>
+            <div class="stats">
+                <div class="stat">
+                    <strong>@Model.Statistics.Total</strong>
+                    <span>всего задач</span>
+                </div>
+                <div class="stat">
+                    <strong>@Model.Statistics.Completed</strong>
+                    <span>выполнено</span>
+                </div>
+            </div>
+        </section>
+
+        @if (!string.IsNullOrWhiteSpace(Model.ErrorMessage))
+        {
+            <div class="notice error" role="alert">@Model.ErrorMessage</div>
+        }
+        @if (!string.IsNullOrWhiteSpace(Model.SuccessMessage))
+        {
+            <div class="notice success" role="status">@Model.SuccessMessage</div>
+        }
+
+        <section class="add-panel">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">НОВОЕ ДЕЛО</p>
+                    <h2>Добавить задачу</h2>
+                </div>
+            </div>
+            <form method="post" asp-page-handler="Create" class="create-form">
+                <div class="field title-field">
+                    <label for="new-title">Название</label>
+                    <input id="new-title" name="title" maxlength="100" placeholder="Например, подготовить презентацию" required />
+                </div>
+                <div class="field">
+                    <label for="new-description">Описание</label>
+                    <input id="new-description" name="description" maxlength="500" placeholder="Необязательно" />
+                </div>
+                <div class="field date-field">
+                    <label for="new-due-date">Срок</label>
+                    <input id="new-due-date" name="dueDate" type="date" />
+                </div>
+                <button class="button primary add-button" type="submit">Добавить</button>
+            </form>
+        </section>
+
+        <section class="task-section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">ВАШ СПИСОК</p>
+                    <h2>Задачи</h2>
+                </div>
+                <span class="task-count">@Model.Tasks.Count</span>
+            </div>
+
+            @if (Model.Tasks.Count == 0)
+            {
+                <div class="empty-state">
+                    <div class="empty-icon">✓</div>
+                    <h3>Пока нет задач</h3>
+                    <p>Добавьте первое дело с помощью формы выше.</p>
+                </div>
+            }
+            else
+            {
+                <div class="task-list">
+                    @foreach (var task in Model.Tasks)
+                    {
+                        <article class="task-card">
+                            <div class="task-card-heading">
+                                <div>
+                                    <span class="status-badge status-@task.Status.ToString().ToLowerInvariant()">
+                                        @task.GetStatusLabel()
+                                    </span>
+                                    <p class="created-date">Добавлена @task.CreatedAt.ToLocalTime().ToString("dd.MM.yyyy")</p>
+                                </div>
+                                <span class="due-date">
+                                    @(task.DueDate?.ToString("dd.MM.yyyy") ?? "Без срока")
+                                </span>
+                            </div>
+
+                            <form method="post" asp-page-handler="Update" class="edit-form">
+                                <input type="hidden" name="id" value="@task.Id" />
+                                <div class="field">
+                                    <label for="title-@task.Id">Название</label>
+                                    <input id="title-@task.Id" name="title" value="@task.Title" maxlength="100" required />
+                                </div>
+                                <div class="field">
+                                    <label for="description-@task.Id">Описание</label>
+                                    <textarea id="description-@task.Id" name="description" rows="2" maxlength="500">@task.Description</textarea>
+                                </div>
+                                <div class="edit-row">
+                                    <div class="field">
+                                        <label for="status-@task.Id">Статус</label>
+                                        <select id="status-@task.Id" name="status">
+                                            @foreach (var status in Enum.GetValues<TaskState>())
+                                            {
+                                                <option value="@status" selected="@(task.Status == status ? "selected" : null)">
+                                                    @TaskItem.GetStatusName(status)
+                                                </option>
+                                            }
+                                        </select>
+                                    </div>
+                                    <div class="field">
+                                        <label for="date-@task.Id">Срок</label>
+                                        <input id="date-@task.Id" name="dueDate" type="date" value="@task.DueDate?.ToString("yyyy-MM-dd")" />
+                                    </div>
+                                </div>
+                                <div class="actions">
+                                    <button class="button primary" type="submit">Сохранить</button>
+                                </div>
+                            </form>
+                            <form method="post" asp-page-handler="Delete" class="delete-form">
+                                <input type="hidden" name="id" value="@task.Id" />
+                                <button class="button danger" type="submit">Удалить задачу</button>
+                            </form>
+                        </article>
+                    }
+                </div>
+            }
+        </section>
+
+        <footer>Данные сохраняются на этом компьютере.</footer>
+    </main>
+</body>
+</html>
